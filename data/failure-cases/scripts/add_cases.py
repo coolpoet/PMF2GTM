@@ -7,10 +7,12 @@ from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CSV_PATH = os.path.join(BASE, "cases.csv")
-FIELDS = ["id", "collected_at", "source_type", "source_name", "title", "url",
-          "published_at", "company", "domain", "stage", "hypothesis",
+FIELDS = ["id", "collected_at", "source_type", "source_name", "region", "title", "url",
+          "published_at", "company", "domain", "domain_group", "stage", "hypothesis",
           "failure_cause", "failure_category", "lessons", "solo_relevance",
           "access", "confidence"]
+DOMAIN_GROUPS = ["생산성/개발도구", "B2B SaaS", "커뮤니티/소셜", "마켓플레이스/O2O",
+                 "에듀테크", "커머스/D2C", "헬스/웰니스", "콘텐츠/AI", "기타"]
 DROP_Q = re.compile(r"^(utm_|fbclid|gclid|ref|si|feature)")
 
 def norm(url):
@@ -36,6 +38,8 @@ def main():
     for it in items:
         if not it.get("url") or not it.get("title"):
             skipped.append(("필수값 없음", it.get("title"))); continue
+        if it.get("domain_group") not in DOMAIN_GROUPS:
+            skipped.append(("domain_group 값 오류: " + str(it.get("domain_group")), it.get("title"))); continue
         n = norm(it["url"]); t = re.sub(r"\W", "", it["title"]).lower()
         if n in seen or t in seen_titles:
             skipped.append(("중복", it["title"])); continue
