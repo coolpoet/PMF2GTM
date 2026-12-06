@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import type { ChatTurn, Coaching, Persona, Report } from "@/lib/schemas";
 
@@ -181,6 +182,10 @@ export default function Home() {
           {status ? ` · 실패 사례 ${status.caseCount}건 연결됨` : ""}
         </span>
       </header>
+      <nav className="tabs" aria-label="도구">
+        <Link href="/" className="active" aria-current="page">1:1 인터뷰 연습</Link>
+        <Link href="/survey">100명 가상 설문</Link>
+      </nav>
 
       <div className="disclaimer" role="note">
         ⚠️ 여기서 만나는 고객은 <b>AI가 만든 가상 인물</b>입니다. 답변은 실제 시장의 목소리가 아니라{" "}
