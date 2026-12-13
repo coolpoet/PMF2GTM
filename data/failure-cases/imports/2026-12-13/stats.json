@@ -1,0 +1,1733 @@
+{
+ "rows": 1738,
+ "rejected": 25,
+ "kept_rows": 1713,
+ "unique_cases": 1248,
+ "merged_rows": 465,
+ "dup_existing": 77,
+ "new_cases": 1171,
+ "dup_existing_list": [
+  [
+   "Artifact",
+   "12eb2e0010;d61278610b"
+  ],
+  [
+   "홈클",
+   "cb568089f2"
+  ],
+  [
+   "Olympia",
+   "229abf5720"
+  ],
+  [
+   "StackDigest",
+   "11c31cab5f"
+  ],
+  [
+   "Wordsworth AI",
+   "11ddb8047d"
+  ],
+  [
+   "Tali",
+   "52a75f1800"
+  ],
+  [
+   "언박서즈",
+   "10baabcccd"
+  ],
+  [
+   "콜버스랩(심야 콜버스)",
+   "db9a8cc838"
+  ],
+  [
+   "보맵",
+   "36cec587a1"
+  ],
+  [
+   "Sonar",
+   "cc6f358262;c7b3a7c8a0"
+  ],
+  [
+   "Reforged Labs",
+   "fc8675a2b0"
+  ],
+  [
+   "Smashing",
+   "94e985b5e4"
+  ],
+  [
+   "Clickety",
+   "3cc35945b6"
+  ],
+  [
+   "Haven",
+   "aacf311d6e"
+  ],
+  [
+   "Lantern",
+   "1561afdc46"
+  ],
+  [
+   "Fieldbook",
+   "e2150f1799"
+  ],
+  [
+   "SharpScholar",
+   "7e18387990"
+  ],
+  [
+   "Patient Communicator",
+   "61203c71d1"
+  ],
+  [
+   "Unifyo",
+   "f49052d59d"
+  ],
+  [
+   "Delight",
+   "d4280ea959"
+  ],
+  [
+   "Plancast",
+   "7e10110498"
+  ],
+  [
+   "Teamometer",
+   "00a84eeac8"
+  ],
+  [
+   "Cusoy",
+   "1cf39506df"
+  ],
+  [
+   "Flud",
+   "e021f8d05f"
+  ],
+  [
+   "Humble Dot",
+   "e1f5c3fac2"
+  ],
+  [
+   "Design Inc.",
+   "fa68c01243"
+  ],
+  [
+   "101 Studios",
+   "33d9fde08e"
+  ],
+  [
+   "140 Canvas",
+   "98c58ea100"
+  ],
+  [
+   "Ansaro",
+   "e7f4b70b9a"
+  ],
+  [
+   "AskTina",
+   "5d07a1ecf5"
+  ],
+  [
+   "BusyMind",
+   "7bf0f57155"
+  ],
+  [
+   "Chowdy",
+   "b2cfcb46a0"
+  ],
+  [
+   "Cuddli",
+   "ad688569b7"
+  ],
+  [
+   "Delite",
+   "d2024e5ba5"
+  ],
+  [
+   "Flux",
+   "72e61817a2"
+  ],
+  [
+   "FreshConnect",
+   "f0f6504376"
+  ],
+  [
+   "Gymlisted",
+   "971ab7149a"
+  ],
+  [
+   "Habitual",
+   "be9dd5a590"
+  ],
+  [
+   "Howell Market",
+   "881b32c154"
+  ],
+  [
+   "Quesma",
+   "dc5e48a7a1"
+  ],
+  [
+   "Kaya.gs",
+   "393e616224"
+  ],
+  [
+   "KnowNet",
+   "4bec6f2f2d"
+  ],
+  [
+   "Kopely",
+   "b8ff8a9d7c"
+  ],
+  [
+   "Legaats",
+   "a13a824d9c"
+  ],
+  [
+   "Lernin Games",
+   "4754923b74"
+  ],
+  [
+   "MealSurfers",
+   "18e27fec42"
+  ],
+  [
+   "Melon",
+   "4516151815"
+  ],
+  [
+   "MotionThink",
+   "b1e8fcce82"
+  ],
+  [
+   "NE Lounge",
+   "408e7f1491"
+  ],
+  [
+   "NewCo",
+   "8a49bee81b"
+  ],
+  [
+   "Okami Pack",
+   "a869faf725"
+  ],
+  [
+   "Onepagetrip",
+   "d8526d0e4a"
+  ],
+  [
+   "Pactero",
+   "205d779a3e"
+  ],
+  [
+   "patron.ai",
+   "5f253ea6c9"
+  ],
+  [
+   "Phez",
+   "28baace7a0"
+  ],
+  [
+   "Playdate",
+   "d8b3f5ed10"
+  ],
+  [
+   "Profitabilly",
+   "776529c1d7"
+  ],
+  [
+   "QuickHaggle",
+   "16d60827e7"
+  ],
+  [
+   "Raw Gains",
+   "ddda496a64"
+  ],
+  [
+   "Refolo",
+   "4312af63a8"
+  ],
+  [
+   "REPitchbook",
+   "b116d2cfc7"
+  ],
+  [
+   "Ropero",
+   "3b0ed9e706"
+  ],
+  [
+   "Sisu Academy",
+   "409bf3e3c2"
+  ],
+  [
+   "Community Coders",
+   "2f97d941f2"
+  ],
+  [
+   "Formatically",
+   "a8b7923cb8"
+  ],
+  [
+   "Swipes",
+   "5ff12ba3ab"
+  ],
+  [
+   "Tailor",
+   "a5ac0a0253"
+  ],
+  [
+   "Tandem",
+   "f3e9ef9320"
+  ],
+  [
+   "Team Voice",
+   "b221ebad87"
+  ],
+  [
+   "Vacation Bird",
+   "16501fa343"
+  ],
+  [
+   "Vivalatina",
+   "68cfa5b8e6"
+  ],
+  [
+   "VO2 Sportswear",
+   "0c5ea92c81"
+  ],
+  [
+   "WedMap",
+   "57d7e19dd5"
+  ],
+  [
+   "WePlate",
+   "a0adcd373b"
+  ],
+  [
+   "Yottio",
+   "4748c95cf0"
+  ],
+  [
+   "Zapstream",
+   "10a9157e89"
+  ],
+  [
+   "Teacher Finder",
+   "98b4bc62fd"
+  ]
+ ],
+ "sources_rows": 1805,
+ "source_documents": 1063,
+ "outcome": [
+  [
+   "폐업",
+   1046
+  ],
+  [
+   "운영중_고전",
+   117
+  ],
+  [
+   "피봇",
+   35
+  ],
+  [
+   "불명",
+   20
+  ],
+  [
+   "성장",
+   13
+  ],
+  [
+   "운영중",
+   13
+  ],
+  [
+   "엑싯",
+   4
+  ]
+ ],
+ "industry": {
+  "SaaS/B2B": {
+   "n": 209,
+   "group": "B2B SaaS",
+   "top": [
+    [
+     "NO_MARKET_NEED",
+     112,
+     53.6
+    ],
+    [
+     "CASH_OUT",
+     68,
+     32.5
+    ],
+    [
+     "PRODUCT",
+     63,
+     30.1
+    ]
+   ],
+   "outcome_closed": 74.2
+  },
+  "커머스": {
+   "n": 134,
+   "group": "커머스/D2C",
+   "top": [
+    [
+     "CASH_OUT",
+     71,
+     53.0
+    ],
+    [
+     "NO_MARKET_NEED",
+     59,
+     44.0
+    ],
+    [
+     "PRICING_COST",
+     45,
+     33.6
+    ]
+   ],
+   "outcome_closed": 84.3
+  },
+  "기타": {
+   "n": 104,
+   "group": "기타",
+   "top": [
+    [
+     "CASH_OUT",
+     43,
+     41.3
+    ],
+    [
+     "NO_MARKET_NEED",
+     26,
+     25.0
+    ],
+    [
+     "PRODUCT",
+     22,
+     21.2
+    ]
+   ],
+   "outcome_closed": 77.9
+  },
+  "콘텐츠/미디어": {
+   "n": 102,
+   "group": "콘텐츠/AI",
+   "top": [
+    [
+     "NO_MARKET_NEED",
+     43,
+     42.2
+    ],
+    [
+     "CASH_OUT",
+     34,
+     33.3
+    ],
+    [
+     "BUSINESS_MODEL",
+     33,
+     32.4
+    ]
+   ],
+   "outcome_closed": 86.3
+  },
+  "핀테크": {
+   "n": 92,
+   "group": "기타",
+   "top": [
+    [
+     "CASH_OUT",
+     43,
+     46.7
+    ],
+    [
+     "NO_MARKET_NEED",
+     26,
+     28.3
+    ],
+    [
+     "REGULATION",
+     20,
+     21.7
+    ]
+   ],
+   "outcome_closed": 84.8
+  },
+  "하드웨어/IoT": {
+   "n": 86,
+   "group": "기타",
+   "top": [
+    [
+     "CASH_OUT",
+     49,
+     57.0
+    ],
+    [
+     "PRODUCT",
+     30,
+     34.9
+    ],
+    [
+     "NO_MARKET_NEED",
+     28,
+     32.6
+    ]
+   ],
+   "outcome_closed": 94.2
+  },
+  "헬스케어": {
+   "n": 71,
+   "group": "헬스/웰니스",
+   "top": [
+    [
+     "CASH_OUT",
+     27,
+     38.0
+    ],
+    [
+     "NO_MARKET_NEED",
+     24,
+     33.8
+    ],
+    [
+     "PRODUCT",
+     17,
+     23.9
+    ]
+   ],
+   "outcome_closed": 87.3
+  },
+  "AI/데이터": {
+   "n": 70,
+   "group": "콘텐츠/AI",
+   "top": [
+    [
+     "CASH_OUT",
+     23,
+     32.9
+    ],
+    [
+     "COMPETITION",
+     20,
+     28.6
+    ],
+    [
+     "NO_MARKET_NEED",
+     19,
+     27.1
+    ]
+   ],
+   "outcome_closed": 71.4
+  },
+  "모빌리티": {
+   "n": 63,
+   "group": "마켓플레이스/O2O",
+   "top": [
+    [
+     "CASH_OUT",
+     40,
+     63.5
+    ],
+    [
+     "COMPETITION",
+     15,
+     23.8
+    ],
+    [
+     "PRICING_COST",
+     15,
+     23.8
+    ]
+   ],
+   "outcome_closed": 85.7
+  },
+  "푸드/F&B": {
+   "n": 57,
+   "group": "커머스/D2C",
+   "top": [
+    [
+     "CASH_OUT",
+     36,
+     63.2
+    ],
+    [
+     "PRICING_COST",
+     32,
+     56.1
+    ],
+    [
+     "NO_MARKET_NEED",
+     19,
+     33.3
+    ]
+   ],
+   "outcome_closed": 94.7
+  },
+  "O2O/로컬서비스": {
+   "n": 55,
+   "group": "마켓플레이스/O2O",
+   "top": [
+    [
+     "CASH_OUT",
+     26,
+     47.3
+    ],
+    [
+     "NO_MARKET_NEED",
+     20,
+     36.4
+    ],
+    [
+     "PRICING_COST",
+     17,
+     30.9
+    ]
+   ],
+   "outcome_closed": 83.6
+  },
+  "소셜/커뮤니티": {
+   "n": 47,
+   "group": "커뮤니티/소셜",
+   "top": [
+    [
+     "NO_MARKET_NEED",
+     29,
+     61.7
+    ],
+    [
+     "PRODUCT",
+     19,
+     40.4
+    ],
+    [
+     "CASH_OUT",
+     19,
+     40.4
+    ]
+   ],
+   "outcome_closed": 93.6
+  },
+  "교육": {
+   "n": 41,
+   "group": "에듀테크",
+   "top": [
+    [
+     "NO_MARKET_NEED",
+     24,
+     58.5
+    ],
+    [
+     "CASH_OUT",
+     14,
+     34.1
+    ],
+    [
+     "BUSINESS_MODEL",
+     12,
+     29.3
+    ]
+   ],
+   "outcome_closed": 82.9
+  },
+  "게임": {
+   "n": 36,
+   "group": "콘텐츠/AI",
+   "top": [
+    [
+     "NO_MARKET_NEED",
+     13,
+     36.1
+    ],
+    [
+     "CASH_OUT",
+     11,
+     30.6
+    ],
+    [
+     "PRODUCT",
+     9,
+     25.0
+    ]
+   ],
+   "outcome_closed": 91.7
+  },
+  "바이오": {
+   "n": 26,
+   "group": "헬스/웰니스",
+   "top": [
+    [
+     "CASH_OUT",
+     12,
+     46.2
+    ],
+    [
+     "PRODUCT",
+     10,
+     38.5
+    ],
+    [
+     "NO_MARKET_NEED",
+     5,
+     19.2
+    ]
+   ],
+   "outcome_closed": 84.6
+  },
+  "부동산/프롭테크": {
+   "n": 26,
+   "group": "마켓플레이스/O2O",
+   "top": [
+    [
+     "CASH_OUT",
+     12,
+     46.2
+    ],
+    [
+     "NO_MARKET_NEED",
+     9,
+     34.6
+    ],
+    [
+     "MACRO",
+     9,
+     34.6
+    ]
+   ],
+   "outcome_closed": 96.2
+  },
+  "여행/숙박": {
+   "n": 19,
+   "group": "마켓플레이스/O2O",
+   "top": [
+    [
+     "COMPETITION",
+     10,
+     52.6
+    ],
+    [
+     "CASH_OUT",
+     9,
+     47.4
+    ],
+    [
+     "NO_MARKET_NEED",
+     6,
+     31.6
+    ]
+   ],
+   "outcome_closed": 84.2
+  },
+  "에너지/환경": {
+   "n": 10,
+   "group": "기타",
+   "top": [
+    [
+     "CASH_OUT",
+     6,
+     60.0
+    ],
+    [
+     "PRICING_COST",
+     5,
+     50.0
+    ],
+    [
+     "COMPETITION",
+     4,
+     40.0
+    ]
+   ],
+   "outcome_closed": 100.0
+  }
+ },
+ "domain_group": [
+  [
+   "기타",
+   292
+  ],
+  [
+   "B2B SaaS",
+   209
+  ],
+  [
+   "콘텐츠/AI",
+   208
+  ],
+  [
+   "커머스/D2C",
+   191
+  ],
+  [
+   "마켓플레이스/O2O",
+   163
+  ],
+  [
+   "헬스/웰니스",
+   97
+  ],
+  [
+   "커뮤니티/소셜",
+   47
+  ],
+  [
+   "에듀테크",
+   41
+  ]
+ ],
+ "stage": {
+  "불명": {
+   "n": 717,
+   "top": [
+    [
+     "NO_MARKET_NEED",
+     287,
+     40.0
+    ],
+    [
+     "CASH_OUT",
+     231,
+     32.2
+    ],
+    [
+     "PRODUCT",
+     181,
+     25.2
+    ],
+    [
+     "BUSINESS_MODEL",
+     140,
+     19.5
+    ],
+    [
+     "PRICING_COST",
+     132,
+     18.4
+    ]
+   ]
+  },
+  "투자 초기(엔젤·시드·시리즈A)": {
+   "n": 252,
+   "top": [
+    [
+     "CASH_OUT",
+     148,
+     58.7
+    ],
+    [
+     "NO_MARKET_NEED",
+     90,
+     35.7
+    ],
+    [
+     "PRICING_COST",
+     67,
+     26.6
+    ],
+    [
+     "BUSINESS_MODEL",
+     66,
+     26.2
+    ],
+    [
+     "PRODUCT",
+     58,
+     23.0
+    ]
+   ]
+  },
+  "확장기(시리즈B+·상장·대규모 투자)": {
+   "n": 201,
+   "top": [
+    [
+     "CASH_OUT",
+     132,
+     65.7
+    ],
+    [
+     "PRICING_COST",
+     65,
+     32.3
+    ],
+    [
+     "NO_MARKET_NEED",
+     59,
+     29.4
+    ],
+    [
+     "BUSINESS_MODEL",
+     46,
+     22.9
+    ],
+    [
+     "COMPETITION",
+     45,
+     22.4
+    ]
+   ]
+  },
+  "초기(아이디어·MVP·출시 직후)": {
+   "n": 78,
+   "top": [
+    [
+     "NO_MARKET_NEED",
+     43,
+     55.1
+    ],
+    [
+     "PRODUCT",
+     33,
+     42.3
+    ],
+    [
+     "CASH_OUT",
+     32,
+     41.0
+    ],
+    [
+     "GTM",
+     31,
+     39.7
+    ],
+    [
+     "TEAM",
+     19,
+     24.4
+    ]
+   ]
+  }
+ },
+ "methods": [
+  [
+   "외부 프로그램(액셀·정부지원)",
+   56,
+   4.5
+  ],
+  [
+   "MVP·베타·파일럿",
+   49,
+   3.9
+  ],
+  [
+   "유료화·가격 테스트",
+   38,
+   3.0
+  ],
+  [
+   "지표 분석(리텐션·A/B)",
+   32,
+   2.6
+  ],
+  [
+   "광고·채널 테스트",
+   30,
+   2.4
+  ],
+  [
+   "크라우드펀딩·사전판매",
+   30,
+   2.4
+  ],
+  [
+   "고객 인터뷰·설문",
+   23,
+   1.8
+  ],
+  [
+   "랜딩페이지·사전등록",
+   13,
+   1.0
+  ]
+ ],
+ "any_method": [
+  232,
+  18.6
+ ],
+ "no_validation_flag": 43,
+ "by_method": {
+  "외부 프로그램(액셀·정부지원)": {
+   "n": 56,
+   "top": [
+    [
+     "CASH_OUT",
+     29,
+     51.8
+    ],
+    [
+     "NO_MARKET_NEED",
+     21,
+     37.5
+    ],
+    [
+     "BUSINESS_MODEL",
+     18,
+     32.1
+    ]
+   ]
+  },
+  "MVP·베타·파일럿": {
+   "n": 49,
+   "top": [
+    [
+     "NO_MARKET_NEED",
+     31,
+     63.3
+    ],
+    [
+     "CASH_OUT",
+     23,
+     46.9
+    ],
+    [
+     "PRODUCT",
+     21,
+     42.9
+    ]
+   ]
+  },
+  "유료화·가격 테스트": {
+   "n": 38,
+   "top": [
+    [
+     "NO_MARKET_NEED",
+     30,
+     78.9
+    ],
+    [
+     "BUSINESS_MODEL",
+     20,
+     52.6
+    ],
+    [
+     "PRODUCT",
+     16,
+     42.1
+    ]
+   ]
+  },
+  "지표 분석(리텐션·A/B)": {
+   "n": 32,
+   "top": [
+    [
+     "CASH_OUT",
+     19,
+     59.4
+    ],
+    [
+     "NO_MARKET_NEED",
+     19,
+     59.4
+    ],
+    [
+     "PRODUCT",
+     17,
+     53.1
+    ]
+   ]
+  },
+  "광고·채널 테스트": {
+   "n": 30,
+   "top": [
+    [
+     "PRICING_COST",
+     16,
+     53.3
+    ],
+    [
+     "GTM",
+     16,
+     53.3
+    ],
+    [
+     "NO_MARKET_NEED",
+     16,
+     53.3
+    ]
+   ]
+  },
+  "크라우드펀딩·사전판매": {
+   "n": 30,
+   "top": [
+    [
+     "CASH_OUT",
+     18,
+     60.0
+    ],
+    [
+     "NO_MARKET_NEED",
+     12,
+     40.0
+    ],
+    [
+     "PRICING_COST",
+     8,
+     26.7
+    ]
+   ]
+  },
+  "고객 인터뷰·설문": {
+   "n": 23,
+   "top": [
+    [
+     "NO_MARKET_NEED",
+     18,
+     78.3
+    ],
+    [
+     "PRODUCT",
+     15,
+     65.2
+    ],
+    [
+     "GTM",
+     14,
+     60.9
+    ]
+   ]
+  },
+  "랜딩페이지·사전등록": {
+   "n": 13,
+   "top": [
+    [
+     "CASH_OUT",
+     8,
+     61.5
+    ],
+    [
+     "PRODUCT",
+     7,
+     53.8
+    ],
+    [
+     "TEAM",
+     6,
+     46.2
+    ]
+   ]
+  }
+ },
+ "no_method_top": [
+  [
+   "CASH_OUT",
+   433,
+   42.6
+  ],
+  [
+   "NO_MARKET_NEED",
+   356,
+   35.0
+  ],
+  [
+   "PRODUCT",
+   223,
+   21.9
+  ],
+  [
+   "PRICING_COST",
+   216,
+   21.3
+  ],
+  [
+   "BUSINESS_MODEL",
+   191,
+   18.8
+  ]
+ ],
+ "lesson_methods": [
+  [
+   "MVP·베타·파일럿",
+   27,
+   2.2
+  ],
+  [
+   "외부 프로그램(액셀·정부지원)",
+   13,
+   1.0
+  ],
+  [
+   "광고·채널 테스트",
+   12,
+   1.0
+  ],
+  [
+   "지표 분석(리텐션·A/B)",
+   11,
+   0.9
+  ],
+  [
+   "유료화·가격 테스트",
+   7,
+   0.6
+  ],
+  [
+   "고객 인터뷰·설문",
+   6,
+   0.5
+  ],
+  [
+   "크라우드펀딩·사전판매",
+   5,
+   0.4
+  ],
+  [
+   "랜딩페이지·사전등록",
+   4,
+   0.3
+  ]
+ ],
+ "codes": [
+  [
+   "CASH_OUT",
+   543,
+   43.5
+  ],
+  [
+   "NO_MARKET_NEED",
+   479,
+   38.4
+  ],
+  [
+   "PRODUCT",
+   313,
+   25.1
+  ],
+  [
+   "PRICING_COST",
+   276,
+   22.1
+  ],
+  [
+   "BUSINESS_MODEL",
+   267,
+   21.4
+  ],
+  [
+   "COMPETITION",
+   207,
+   16.6
+  ],
+  [
+   "GTM",
+   198,
+   15.9
+  ],
+  [
+   "TEAM",
+   167,
+   13.4
+  ],
+  [
+   "CUSTOMER_FOCUS",
+   159,
+   12.7
+  ],
+  [
+   "TIMING",
+   129,
+   10.3
+  ],
+  [
+   "SCALING",
+   119,
+   9.5
+  ],
+  [
+   "MACRO",
+   119,
+   9.5
+  ],
+  [
+   "REGULATION",
+   92,
+   7.4
+  ],
+  [
+   "PIVOT_FAIL",
+   68,
+   5.4
+  ],
+  [
+   "PARTNER_DEPENDENCE",
+   65,
+   5.2
+  ],
+  [
+   "INVESTOR_ISSUES",
+   50,
+   4.0
+  ],
+  [
+   "OTHER",
+   49,
+   3.9
+  ],
+  [
+   "BURNOUT",
+   44,
+   3.5
+  ],
+  [
+   "LEGAL_IP",
+   38,
+   3.0
+  ],
+  [
+   "GOV_DEPENDENCE",
+   12,
+   1.0
+  ]
+ ],
+ "categories": [
+  [
+   "funding",
+   558,
+   44.7
+  ],
+  [
+   "no_market_need",
+   550,
+   44.1
+  ],
+  [
+   "monetization",
+   452,
+   36.2
+  ],
+  [
+   "execution",
+   425,
+   34.1
+  ],
+  [
+   "timing",
+   231,
+   18.5
+  ],
+  [
+   "competition",
+   207,
+   16.6
+  ],
+  [
+   "acquisition",
+   198,
+   15.9
+  ],
+  [
+   "team",
+   193,
+   15.5
+  ],
+  [
+   "regulation",
+   129,
+   10.3
+  ],
+  [
+   "other",
+   107,
+   8.6
+  ]
+ ],
+ "existing_categories": [
+  [
+   "no_market_need",
+   193,
+   50.5
+  ],
+  [
+   "execution",
+   147,
+   38.5
+  ],
+  [
+   "acquisition",
+   131,
+   34.3
+  ],
+  [
+   "monetization",
+   128,
+   33.5
+  ],
+  [
+   "competition",
+   86,
+   22.5
+  ],
+  [
+   "funding",
+   84,
+   22.0
+  ],
+  [
+   "team",
+   79,
+   20.7
+  ],
+  [
+   "timing",
+   30,
+   7.9
+  ],
+  [
+   "regulation",
+   20,
+   5.2
+  ],
+  [
+   "other",
+   15,
+   3.9
+  ]
+ ],
+ "existing_filled": 382,
+ "gaps": [
+  [
+   "수요(문제) 검증",
+   550,
+   44.1
+  ],
+  [
+   "지불의사·수익구조 검증",
+   452,
+   36.2
+  ],
+  [
+   "제품 완성도·실행",
+   313,
+   25.1
+  ],
+  [
+   "대안·경쟁 검증",
+   207,
+   16.6
+  ],
+  [
+   "획득 채널(GTM) 검증",
+   198,
+   15.9
+  ],
+  [
+   "확장 준비도",
+   119,
+   9.5
+  ]
+ ],
+ "cash_out": {
+  "n": 543,
+  "only": 107,
+  "co": [
+   [
+    "NO_MARKET_NEED",
+    182,
+    33.5
+   ],
+   [
+    "PRICING_COST",
+    155,
+    28.5
+   ],
+   [
+    "BUSINESS_MODEL",
+    144,
+    26.5
+   ],
+   [
+    "PRODUCT",
+    129,
+    23.8
+   ],
+   [
+    "TEAM",
+    114,
+    21.0
+   ],
+   [
+    "COMPETITION",
+    92,
+    16.9
+   ]
+  ]
+ },
+ "pairs": [
+  [
+   "CASH_OUT+NO_MARKET_NEED",
+   182
+  ],
+  [
+   "NO_MARKET_NEED+PRODUCT",
+   166
+  ],
+  [
+   "CASH_OUT+PRICING_COST",
+   155
+  ],
+  [
+   "BUSINESS_MODEL+CASH_OUT",
+   144
+  ],
+  [
+   "NO_MARKET_NEED+PRICING_COST",
+   133
+  ],
+  [
+   "BUSINESS_MODEL+NO_MARKET_NEED",
+   129
+  ],
+  [
+   "CASH_OUT+PRODUCT",
+   129
+  ],
+  [
+   "GTM+NO_MARKET_NEED",
+   129
+  ],
+  [
+   "CASH_OUT+TEAM",
+   114
+  ],
+  [
+   "BUSINESS_MODEL+PRODUCT",
+   104
+  ]
+ ],
+ "n_codes": [
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   420
+  ],
+  [
+   2,
+   233
+  ],
+  [
+   3,
+   288
+  ],
+  [
+   4,
+   306
+  ]
+ ],
+ "solo": {
+  "n": 73,
+  "top": [
+   [
+    "NO_MARKET_NEED",
+    44,
+    60.3
+   ],
+   [
+    "PRODUCT",
+    33,
+    45.2
+   ],
+   [
+    "GTM",
+    32,
+    43.8
+   ],
+   [
+    "CASH_OUT",
+    28,
+    38.4
+   ],
+   [
+    "TEAM",
+    21,
+    28.8
+   ],
+   [
+    "CUSTOMER_FOCUS",
+    18,
+    24.7
+   ],
+   [
+    "BUSINESS_MODEL",
+    18,
+    24.7
+   ],
+   [
+    "PRICING_COST",
+    12,
+    16.4
+   ]
+  ],
+  "industry": [
+   [
+    "SaaS/B2B",
+    34
+   ],
+   [
+    "헬스케어",
+    6
+   ],
+   [
+    "소셜/커뮤니티",
+    6
+   ],
+   [
+    "기타",
+    5
+   ],
+   [
+    "AI/데이터",
+    4
+   ],
+   [
+    "커머스",
+    4
+   ],
+   [
+    "게임",
+    3
+   ],
+   [
+    "콘텐츠/미디어",
+    3
+   ]
+  ]
+ },
+ "reality": {
+  "n": 31,
+  "dup_existing": 0,
+  "category": [
+   [
+    "드롭쉬핑",
+    4
+   ],
+   [
+    "AI SaaS",
+    4
+   ],
+   [
+    "주식 및 코인 자동매매",
+    3
+   ],
+   [
+    "AI 유튜브 자동화",
+    3
+   ],
+   [
+    "온라인 부업 강의",
+    2
+   ],
+   [
+    "스마트스토어",
+    2
+   ],
+   [
+    "무인점포 창업",
+    2
+   ],
+   [
+    "애드센스",
+    2
+   ],
+   [
+    "AI 블로그 자동화",
+    2
+   ],
+   [
+    "해외 구매대행",
+    2
+   ],
+   [
+    "AI 에이전트 수익화",
+    1
+   ],
+   [
+    "개발자 도구 스타트업",
+    1
+   ],
+   [
+    "쿠팡파트너스 및 제휴 마케팅",
+    1
+   ],
+   [
+    "무자본 창업",
+    1
+   ],
+   [
+    "퀀트 투자",
+    1
+   ]
+  ],
+  "case_type": [
+   [
+    "실패",
+    12
+   ],
+   [
+    "손실",
+    7
+   ],
+   [
+    "공식 확인 사기",
+    6
+   ],
+   [
+    "저수익",
+    4
+   ],
+   [
+    "과장 의심",
+    1
+   ],
+   [
+    "소비자 피해",
+    1
+   ]
+  ],
+  "platform": [
+   [
+    "Reddit",
+    12
+   ],
+   [
+    "네이버 블로그",
+    8
+   ],
+   [
+    "소비자 보호기관",
+    6
+   ],
+   [
+    "해외 개인 블로그",
+    2
+   ],
+   [
+    "Hacker News",
+    2
+   ],
+   [
+    "공개 커뮤니티",
+    1
+   ]
+  ],
+  "reliability": [
+   [
+    "낮음(당사자 진술만)",
+    18
+   ],
+   [
+    "중간(당사자 증빙 첨부)",
+    7
+   ],
+   [
+    "높음(독립 확인)",
+    6
+   ]
+  ]
+ }
+}
